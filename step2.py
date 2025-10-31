@@ -114,18 +114,7 @@
     "\n",
     "root.mainloop()"
    ]
-  },
-  {
-   "cell_type": "markdown",
-   "id": "de35d713-858f-4344-8da0-1671fa6d4991",
-   "metadata": {},
-   "source": [
-    "Series.values : Return Series as ndarray or ndarray-like depending on the dtype.\n",
-    "numpy.issubdtype(arg1, arg2) : 最初の引数が型階層内でそれより低い/等しい型コードである場合、 True を返します。\n",
-    "Series.astype(type) : typeの変換\n",
-    "np.diff(List) : 隣同士の差分を計算\n"
-   ]
-  }
+  
  ],
  "metadata": {
   "kernelspec": {
